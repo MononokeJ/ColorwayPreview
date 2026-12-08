@@ -71,6 +71,23 @@
     "pdf": "pattern-640f50344b734e10/沈星回_甜梦如织_原色完整图解_159x273.pdf"
   },
   {
+    "id": "pattern-7db4ddc2cf4548a8",
+    "columns": 299,
+    "rows": 299,
+    "availability": {
+      "overview": true,
+      "writtenPattern": true
+    },
+    "packageSha256": "2669d90e00c10fb8461006add40705f68ea62624af925ce5e10f65f3a6e883cc",
+    "writtenPatternLanguage": "zh-CN",
+    "name": "嘉年相聚_神里绫人",
+    "package": "pattern-7db4ddc2cf4548a8/pattern.omchart",
+    "thumbnail": "pattern-7db4ddc2cf4548a8/thumbnail.png",
+    "preview": "pattern-7db4ddc2cf4548a8/preview.png",
+    "author": "Mononoke_J",
+    "description": ""
+  },
+  {
     "id": "pattern-89a1f2ff58634d01",
     "columns": 159,
     "rows": 263,
