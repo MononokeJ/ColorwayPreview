@@ -27,6 +27,24 @@
     ]
   },
   {
+    "id": "pattern-5116a9dfa75b4e3d",
+    "columns": 299,
+    "rows": 299,
+    "availability": {
+      "overview": true,
+      "writtenPattern": true
+    },
+    "packageSha256": "1ae71e6ea307f71c3e3601ed786529e36042f0372d040602cf3b14011352648e",
+    "writtenPatternLanguage": "zh-CN",
+    "name": "神里绫人",
+    "package": "pattern-5116a9dfa75b4e3d/pattern.omchart",
+    "thumbnail": "pattern-5116a9dfa75b4e3d/thumbnail.png",
+    "preview": "pattern-5116a9dfa75b4e3d/preview.png",
+    "author": "Mononoke_J",
+    "description": "",
+    "photos": []
+  },
+  {
     "id": "pattern-994613b1d0124b92",
     "columns": 159,
     "rows": 259,
