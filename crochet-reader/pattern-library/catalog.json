@@ -75,6 +75,24 @@
     "pdf": "pattern-40bfcbcc9198408f/夏以昼_甜梦如织v2_原色完整图解_159x259.pdf"
   },
   {
+    "id": "pattern-4df1f46a021b47eb",
+    "columns": 299,
+    "rows": 299,
+    "availability": {
+      "overview": true,
+      "writtenPattern": true
+    },
+    "packageSha256": "75e52f770a4fb3a9fcd82ff68a945d24b7e4b952316ab41433bed34ba0276110",
+    "writtenPatternLanguage": "zh-CN",
+    "name": "嘉年相聚 魈",
+    "package": "pattern-4df1f46a021b47eb/pattern.omchart",
+    "thumbnail": "pattern-4df1f46a021b47eb/thumbnail.png",
+    "preview": "pattern-4df1f46a021b47eb/preview.png",
+    "author": "Mononoke_J",
+    "description": "",
+    "photos": []
+  },
+  {
     "id": "pattern-640f50344b734e10",
     "columns": 159,
     "rows": 273,
