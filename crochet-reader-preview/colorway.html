@@ -9,12 +9,12 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <meta name="description" content="支持单色或多色线材的配色预览与钩织效果模拟。" data-i18n-content="colorway.description" />
     <title>效果预览</title>
-    <script type="module" crossorigin src="./assets/colorway-lMt9x1W8.js"></script>
+    <script type="module" crossorigin src="./assets/colorway-DNUxH2Vp.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/acceptance-badge-DodOg5mt.js">
     <link rel="modulepreload" crossorigin href="./assets/follow-package-source-CiS1jJ4Q.js">
     <link rel="modulepreload" crossorigin href="./assets/lucide-DXz1IKd6.js">
     <link rel="stylesheet" crossorigin href="./assets/acceptance-badge-Dv6hkEu1.css">
-    <link rel="stylesheet" crossorigin href="./assets/colorway-C_0ly06Y.css">
+    <link rel="stylesheet" crossorigin href="./assets/colorway-C2yb6xjc.css">
   </head>
   <body>
     <header class="app-bar">
@@ -32,6 +32,10 @@
           <div class="preview-status-area"><span id="render-status" class="render-status" aria-live="polite" data-i18n="colorway.waiting">等待图解</span><div id="delete-confirm" class="delete-confirm" role="alertdialog" aria-label="移除当前图解确认" data-i18n-aria-label="colorway.removeConfirmLabel" hidden><span data-i18n="colorway.removeConfirm">移除当前图解？</span><button id="cancel-delete-image" class="secondary-button compact-action" type="button" data-i18n="colorway.cancel">取消</button><button id="confirm-delete-image" class="danger-action compact-action" type="button" data-i18n="colorway.delete">删除</button></div></div>
         </div>
         <div id="preview-stage" class="preview-stage" tabindex="0" aria-label="像素图预览，可拖动和缩放" data-i18n-aria-label="colorway.emptyPreview"><canvas id="preview-canvas"></canvas><button id="empty-upload" class="empty-state" type="button"><span class="empty-icon"><i data-lucide="image-plus"></i></span><strong data-i18n="colorway.upload">导入 .omchart 数据包或内含数据包的 PDF</strong></button></div>
+        <div id="render-progress" class="render-progress" role="status" hidden>
+          <span id="render-progress-label"></span>
+          <progress id="render-progress-bar" max="1" aria-labelledby="render-progress-label"></progress>
+        </div>
         <input id="file-input" type="file" accept=".omchart,.pdf,application/pdf" hidden />
       </section>
       <aside class="controls-pane" aria-label="配色设置" data-i18n-aria-label="colorway.settings">
