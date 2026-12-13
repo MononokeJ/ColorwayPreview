@@ -7,27 +7,36 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <meta name="description" content="在浏览器本地为覆盖马赛克最终黑白像素图配置两套单色或多色线材配色。" data-i18n-content="colorway.description" />
-    <title>覆盖马赛克配色预览器</title>
-    <script type="module" crossorigin src="./assets/colorway-CaIhRaBC.js"></script>
+    <meta name="description" content="支持单色或多色线材的配色预览与钩织效果模拟。" data-i18n-content="colorway.description" />
+    <title>效果预览</title>
+    <script type="module" crossorigin src="./assets/colorway-5xZUKjcw.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/acceptance-badge-DmDYBg_n.js">
-    <link rel="modulepreload" crossorigin href="./assets/lucide-BLv26vk8.js">
+    <link rel="modulepreload" crossorigin href="./assets/follow-package-source-CiS1jJ4Q.js">
+    <link rel="modulepreload" crossorigin href="./assets/lucide-DXz1IKd6.js">
     <link rel="stylesheet" crossorigin href="./assets/acceptance-badge-Dv6hkEu1.css">
-    <link rel="stylesheet" crossorigin href="./assets/colorway-C1Wd7R3B.css">
+    <link rel="stylesheet" crossorigin href="./assets/colorway-C2yb6xjc.css">
   </head>
   <body>
     <header class="app-bar">
-      <div class="colorway-titlebar"><a class="icon-button toolbox-back" href="./index.html" title="返回工具箱" aria-label="返回工具箱" data-i18n-title="colorway.backToolbox" data-i18n-aria-label="colorway.backToolbox"><i data-lucide="arrow-left"></i></a><div class="brand-block"><img class="brand-icon" src="./crochet-reader-app-icon-192.png" width="24" height="24" alt="" aria-hidden="true" /><div><h1 data-i18n="colorway.brand">配色预览</h1><p id="product-version">v--</p></div></div></div>
+      <div class="colorway-titlebar"><a class="icon-button toolbox-back" href="./index.html" title="返回工具箱" aria-label="返回工具箱" data-i18n-title="colorway.backToolbox" data-i18n-aria-label="colorway.backToolbox"><i data-lucide="arrow-left"></i></a><div class="brand-block"><img class="brand-icon" src="./crochet-reader-app-icon-192.png" width="24" height="24" alt="" aria-hidden="true" /><div><h1 data-i18n="colorway.brand">效果预览</h1><p id="product-version">v--</p></div></div></div>
       <div class="colorway-header-actions"><button id="reset-button" class="text-button reset-color-button" type="button" title="重置配色" aria-label="重置配色" data-i18n-title="colorway.reset" data-i18n-aria-label="colorway.reset"><i data-lucide="rotate-ccw"></i><span class="reset-color-label" data-i18n="colorway.reset">重置配色</span></button><div id="language-switch"></div></div>
     </header>
     <main class="workspace">
       <section id="preview-pane" class="preview-pane" aria-label="图片预览" data-i18n-aria-label="colorway.preview">
         <div class="preview-heading">
-          <div id="preview-tools" class="preview-tools" aria-label="预览工具" data-i18n-aria-label="colorway.previewTools" hidden><button id="zoom-label" class="zoom-readout" type="button" title="点击恢复 100%" aria-label="点击恢复 100%" data-i18n-title="colorway.resetZoom" data-i18n-aria-label="colorway.resetZoom" disabled>--</button><button id="fit-view" class="tool-button responsive-tool" type="button" title="适合屏幕" data-i18n-title="colorway.fit" disabled><i data-lucide="maximize-2"></i><span class="responsive-label" data-i18n="colorway.fit">适合屏幕</span></button><button id="delete-image" class="icon-button compact danger-button" type="button" title="删除当前图片" aria-label="删除当前图片" data-i18n-title="colorway.removeImage" data-i18n-aria-label="colorway.removeImage" disabled><i data-lucide="trash-2"></i></button></div>
-          <div class="preview-status-area"><span id="render-status" class="render-status" aria-live="polite" data-i18n="colorway.waiting">等待图片</span><div id="delete-confirm" class="delete-confirm" role="alertdialog" aria-label="删除当前图片确认" data-i18n-aria-label="colorway.removeConfirmLabel" hidden><span data-i18n="colorway.removeConfirm">删除当前图片？</span><button id="cancel-delete-image" class="secondary-button compact-action" type="button" data-i18n="colorway.cancel">取消</button><button id="confirm-delete-image" class="danger-action compact-action" type="button" data-i18n="colorway.delete">删除</button></div></div>
+          <div id="preview-tools" class="preview-tools" aria-label="预览工具" data-i18n-aria-label="colorway.previewTools" hidden><button id="zoom-label" class="zoom-readout" type="button" title="点击恢复 100%" aria-label="点击恢复 100%" data-i18n-title="colorway.resetZoom" data-i18n-aria-label="colorway.resetZoom" disabled>--</button><button id="fit-view" class="tool-button responsive-tool" type="button" title="适合屏幕" data-i18n-title="colorway.fit" disabled><i data-lucide="maximize-2"></i><span class="responsive-label" data-i18n="colorway.fit">适合屏幕</span></button><button id="delete-image" class="icon-button compact danger-button" type="button" title="移除当前图解" aria-label="移除当前图解" data-i18n-title="colorway.removeImage" data-i18n-aria-label="colorway.removeImage" disabled><i data-lucide="trash-2"></i></button></div>
+          <div class="preview-modes" id="preview-modes" role="group" aria-label="预览模式" data-i18n-aria-label="colorway.mode" hidden>
+            <button type="button" id="mode-pixel" aria-pressed="true" data-i18n="colorway.pixel">像素图</button>
+            <button type="button" id="mode-yarn" aria-pressed="false" data-i18n="colorway.yarn">模拟效果图</button>
+          </div>
+          <div class="preview-status-area"><span id="render-status" class="render-status" aria-live="polite" data-i18n="colorway.waiting">等待图解</span><div id="delete-confirm" class="delete-confirm" role="alertdialog" aria-label="移除当前图解确认" data-i18n-aria-label="colorway.removeConfirmLabel" hidden><span data-i18n="colorway.removeConfirm">移除当前图解？</span><button id="cancel-delete-image" class="secondary-button compact-action" type="button" data-i18n="colorway.cancel">取消</button><button id="confirm-delete-image" class="danger-action compact-action" type="button" data-i18n="colorway.delete">删除</button></div></div>
         </div>
-        <div id="preview-stage" class="preview-stage" tabindex="0" aria-label="像素图预览，可拖动和缩放" data-i18n-aria-label="colorway.emptyPreview"><canvas id="preview-canvas"></canvas><button id="empty-upload" class="empty-state" type="button"><span class="empty-icon"><i data-lucide="image-plus"></i></span><strong data-i18n="colorway.upload">点击上传图片</strong><span data-i18n="colorway.uploadHint">最终实际大小黑白像素图</span></button></div>
-        <input id="file-input" type="file" accept="image/*,.png,.jpg,.jpeg" hidden />
+        <div id="preview-stage" class="preview-stage" tabindex="0" aria-label="像素图预览，可拖动和缩放" data-i18n-aria-label="colorway.emptyPreview"><canvas id="preview-canvas"></canvas><button id="empty-upload" class="empty-state" type="button"><span class="empty-icon"><i data-lucide="image-plus"></i></span><strong data-i18n="colorway.upload">导入 .omchart 数据包或内含数据包的 PDF</strong></button></div>
+        <div id="render-progress" class="render-progress" role="status" hidden>
+          <span id="render-progress-label"></span>
+          <progress id="render-progress-bar" max="1" aria-labelledby="render-progress-label"></progress>
+        </div>
+        <input id="file-input" type="file" accept=".omchart,.pdf,application/pdf" hidden />
       </section>
       <aside class="controls-pane" aria-label="配色设置" data-i18n-aria-label="colorway.settings">
         <div class="colorway-grid">
@@ -37,6 +46,6 @@
         <div class="swap-row"><button id="swap-colors" class="tool-button" type="button"><i data-lucide="arrow-left-right"></i><span data-i18n="colorway.swap">交换黑白配色</span></button><p id="contrast-message" class="contrast-message"></p></div>
         <section class="control-section export-section" aria-labelledby="export-title"><div class="section-heading"><div><span class="step-index cyan">03</span><h2 id="export-title" data-i18n="colorway.export">导出</h2></div></div><div class="export-actions"><button id="download-button" class="primary-button" type="button" disabled><i data-lucide="download"></i><span data-i18n="colorway.savePng">保存 PNG</span></button></div><p id="export-message" class="status-message" aria-live="polite"></p></section>
       </aside>
-    </main>
+    </main>
   </body>
 </html>
