@@ -57,6 +57,42 @@
     "pdf": "pattern-05fc6d8c73c44426/祁煜_甜梦如织_原色完整图解_159x295.pdf"
   },
   {
+    "id": "pattern-0f49f9bad78147a7",
+    "columns": 299,
+    "rows": 299,
+    "availability": {
+      "overview": true,
+      "writtenPattern": true
+    },
+    "packageSha256": "e3780291cc2a0eb34f479fca1b7fe93563708404b3baeacea20fa4b59f74064f",
+    "writtenPatternLanguage": "zh-CN",
+    "name": "嘉年相聚 钟离",
+    "package": "pattern-0f49f9bad78147a7/pattern.omchart",
+    "thumbnail": "pattern-0f49f9bad78147a7/thumbnail.png",
+    "preview": "pattern-0f49f9bad78147a7/preview.png",
+    "author": "Mononoke_J",
+    "description": "",
+    "photos": []
+  },
+  {
+    "id": "pattern-3982a424311d4d9b",
+    "columns": 299,
+    "rows": 299,
+    "availability": {
+      "overview": true,
+      "writtenPattern": true
+    },
+    "packageSha256": "39d713ddf0a4ee3da3aac5e708366fbfc0a4389145cc251ef8fb6c3aa4b0e757",
+    "writtenPatternLanguage": "zh-CN",
+    "name": "嘉年相聚 散兵",
+    "package": "pattern-3982a424311d4d9b/pattern.omchart",
+    "thumbnail": "pattern-3982a424311d4d9b/thumbnail.png",
+    "preview": "pattern-3982a424311d4d9b/preview.png",
+    "author": "Mononoke_J",
+    "description": "",
+    "photos": []
+  },
+  {
     "id": "pattern-40bfcbcc9198408f",
     "columns": 159,
     "rows": 259,
