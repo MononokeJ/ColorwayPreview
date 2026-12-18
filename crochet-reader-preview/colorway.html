@@ -9,7 +9,7 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <meta name="description" content="支持单色或多色线材的配色预览与钩织效果模拟。" data-i18n-content="colorway.description" />
     <title>效果预览</title>
-    <script type="module" crossorigin src="./assets/colorway-BxGFk0_J.js"></script>
+    <script type="module" crossorigin src="./assets/colorway-BPKUhcSu.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/acceptance-badge-CSaTQkKq.js">
     <link rel="modulepreload" crossorigin href="./assets/follow-package-source-CiS1jJ4Q.js">
     <link rel="modulepreload" crossorigin href="./assets/lucide-CrL34H7d.js">
@@ -36,7 +36,8 @@
           <span id="render-progress-label"></span>
           <progress id="render-progress-bar" max="1" aria-labelledby="render-progress-label"></progress>
         </div>
-        <input id="file-input" type="file" accept=".omchart,.pdf,application/pdf" hidden />
+        <!-- iOS Files may hide .omchart when accept is set. Validate after selection. -->
+        <input id="file-input" type="file" hidden />
       </section>
       <aside id="color-controls" class="controls-pane" aria-label="配色设置" data-i18n-aria-label="colorway.settings" hidden>
         <div class="panel-head">
